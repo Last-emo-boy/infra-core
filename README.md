@@ -14,7 +14,7 @@
 [![Go Report Card](https://goreportcard.com/badge/github.com/Last-emo-boy/infra-core)](https://goreportcard.com/report/github.com/Last-emo-boy/infra-core)
 [![Security Score](https://img.shields.io/snyk/vulnerabilities/github/Last-emo-boy/infra-core)](https://snyk.io/test/github/Last-emo-boy/infra-core)
 
-[![License](https://img.shields.io/github/license/Last-emo-boy/infra-core)](https://github.com/Last-emo-boy/infra-core/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/license-MITNC--1.0-blue)](https://github.com/Last-emo-boy/infra-core/blob/main/LICENSE)
 [![GitHub issues](https://img.shields.io/github/issues/Last-emo-boy/infra-core)](https://github.com/Last-emo-boy/infra-core/issues)
 [![GitHub pull requests](https://img.shields.io/github/issues-pr/Last-emo-boy/infra-core)](https://github.com/Last-emo-boy/infra-core/pulls)
 [![GitHub stars](https://img.shields.io/github/stars/Last-emo-boy/infra-core?style=social)](https://github.com/Last-emo-boy/infra-core/stargazers)
